@@ -2,7 +2,7 @@
 
 A 3-month sales forecast using Python, shown in a Power BI dashboard.
 
-![Dashboard](Dashboard.png)
+[Dashboard](Dashboard.png)
 
 ## What I did
 - Grouped 300 fictional 2024 orders into monthly revenue
